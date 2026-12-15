@@ -1,3 +1,3 @@
-Hi there 👋 I’m Militza, but most people call me Millie. I’m a multidisciplinary digital designer based in Mexico, exploring the intersection of design, information, and technology. With a background in visual arts, digital design, and programming, I’m interested in how people interact with technology and make sense of information. I enjoy combining visual storytelling with technical experimentation to create meaningful interactive experiences.
+Hi there 👋 I’m Militza, but i go by Millie. Digital designer based in Mexico, interested in the ways people interact and make sense of information through digital experiences. With a background in visual arts, design, and computing, I bring together visual storytelling, systems thinking, and technical experimentation to create thoughtful, engaging experiences.
 
-Away from my screen, you’ll usually find me reading, sketching at a café, taking photos, or collecting inspiration from the little details of everyday culture.
+Away from my screen, you'll usually find me reading, sketching at a café, taking photos, or collecting inspiration from the little details of everyday culture.
